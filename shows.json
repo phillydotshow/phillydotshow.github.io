@@ -1,5 +1,26 @@
 [
   {
+    "date": "Jan 02 (Sat)",
+    "time": "6:30pm-11pm",
+    "place": "The Rotunda",
+    "artists": "R.A.M.B.O., Tørsö, Invertebrates, The HIRS Collective, Teddy Duchamp's Army",
+    "description": ""
+  },
+  {
+    "date": "Jan 03 (Sun)",
+    "time": "",
+    "place": "Nikki Lopez",
+    "artists": "Combust, Step 2 This, Lose Sight",
+    "description": ""
+  },
+  {
+    "date": "Jan 07 (Thu)",
+    "time": "7pm-11pm",
+    "place": "The First Unitarian Church",
+    "artists": "Madman, Demonstrate, Down To The Wire, Ballistix, On The Ground",
+    "description": ""
+  },
+  {
     "date": "Jan 15 (Fri)",
     "time": "7pm",
     "place": "University Lutheran Church",
@@ -21,6 +42,20 @@
     "description": ""
   },
   {
+    "date": "Jan 20 (Wed)",
+    "time": "",
+    "place": "Underground Arts",
+    "artists": "Anna von Hausswolff",
+    "description": ""
+  },
+  {
+    "date": "Jan 22 (Fri)",
+    "time": "8pm",
+    "place": "The Perch (Large Room)",
+    "artists": "Michael Foster's The Ghost (Michael Foster/Zach Rowden/Joey Sullivan) + Ihba Baskette & The Wandering Talisman Ensemble",
+    "description": ""
+  },
+  {
     "date": "Jan 23 (Fri)",
     "time": "7pm",
     "place": "Johnny Brenda's",
@@ -32,6 +67,13 @@
     "time": "",
     "place": "Nikki Lopez",
     "artists": "Murder Junkies, Rubbish, Sloppy Bitches, Bad To Worse",
+    "description": ""
+  },
+  {
+    "date": "Jan 23 (Sat)",
+    "time": "",
+    "place": "Underground Arts",
+    "artists": "Dead Pioneers",
     "description": ""
   },
   {
@@ -98,6 +140,13 @@
     "description": ""
   },
   {
+    "date": "Jan 30 (Sat)",
+    "time": "6:30pm",
+    "place": "The Perch (Large Room)",
+    "artists": "Gaza Soup Kitchen benefit: Sham-E-Ali Nayeem & Julius Masri, Strawberry Hands, Masks Off & G League Ignite",
+    "description": ""
+  },
+  {
     "date": "Jan 30 (Fri)",
     "time": "7pm, $10-15",
     "place": "Brickbat Books",
@@ -116,6 +165,13 @@
     "time": "",
     "place": "First Unitarian Church",
     "artists": "Reversal Of Man, Vs Self, Concealer, Policy of 3, Fracture, Holidays In United States, Sue",
+    "description": ""
+  },
+  {
+    "date": "Jan 30 (Sat)",
+    "time": "",
+    "place": "The Rotunda",
+    "artists": "First Day Back, Rainer Maria, Frail, Sin Against Sin, Brain Tourniquet, Open City",
     "description": ""
   },
   {
@@ -168,6 +224,13 @@
     "description": ""
   },
   {
+    "date": "Feb 05 (Fri)",
+    "time": "",
+    "place": "Underground Arts",
+    "artists": "The Tony Danza Tapdance Extravaganza, Cave In, Primitive Man",
+    "description": ""
+  },
+  {
     "date": "Feb 06 (Fri)",
     "time": "",
     "place": "Underground Arts",
@@ -207,6 +270,20 @@
     "time": "",
     "place": "Johnny Brenda's",
     "artists": "The Black Heart Procession",
+    "description": ""
+  },
+  {
+    "date": "Feb 12 (Fri)",
+    "time": "",
+    "place": "Johnny Brenda's",
+    "artists": "Gripper, Mopar Stars, Josephine Network, Shampoo",
+    "description": ""
+  },
+  {
+    "date": "Feb 12 (Fri)",
+    "time": "",
+    "place": "The Fillmore",
+    "artists": "Caskets, Nerv, Point North",
     "description": ""
   },
   {
@@ -252,6 +329,13 @@
     "description": ""
   },
   {
+    "date": "Feb 20 (Sat)",
+    "time": "",
+    "place": "PhilaMOCA",
+    "artists": "The Body, Cel Genesis",
+    "description": ""
+  },
+  {
     "date": "Feb 21 (Sat)",
     "time": "7pm",
     "place": "Johnny Brenda's",
@@ -270,6 +354,13 @@
     "time": "7pm, $10-15",
     "place": "Cookies Place, 1316 S 36th St",
     "artists": "Drunks With Guns, Drums Like Machine Guns, Stroker, Agita, Uncle Blender",
+    "description": ""
+  },
+  {
+    "date": "Feb 26 (Fri)",
+    "time": "",
+    "place": "Brooklyn Bowl",
+    "artists": "Northlane, Allt, Aviana, Reliqa",
     "description": ""
   },
   {
@@ -305,6 +396,13 @@
     "time": "",
     "place": "Johnny Brenda's",
     "artists": "Sheer Mag w/ Dirty Fences, Nancy, and The Smarthearts",
+    "description": ""
+  },
+  {
+    "date": "Mar 02 (Tue)",
+    "time": "",
+    "place": "The Met",
+    "artists": "Meshuggah, Testament, Blood Incantation",
     "description": ""
   },
   {
@@ -410,6 +508,13 @@
     "time": "08:00PM",
     "place": "Johnny Brenda's",
     "artists": "Joe Lally (Fugazi) + Yanni (Stinking Lizaveta) + Jason K (Hot Snakes), Deathbird Earth, Bruxxer",
+    "description": ""
+  },
+  {
+    "date": "Mar 12 (Fri)",
+    "time": "",
+    "place": "Brooklyn Bowl",
+    "artists": "Thrown, Guilt Trip, Fromjoy",
     "description": ""
   },
   {
@@ -532,6 +637,13 @@
     "description": ""
   },
   {
+    "date": "Mar 20 (Sat)",
+    "time": "",
+    "place": "Franklin Music Hall",
+    "artists": "Currents, Vana, Dreamwake, Stick to Your Guns",
+    "description": ""
+  },
+  {
     "date": "Mar 21 (Sat)",
     "time": "7pm-11pm",
     "place": "St. Michael's Lutheran Church Sanctuary, 2139 E Cumberland St.",
@@ -648,6 +760,13 @@
     "time": "7:30PM",
     "place": "Century Bar",
     "artists": "June Bender, Jason Carr w/ Koof Ibi",
+    "description": ""
+  },
+  {
+    "date": "Mar 26 (Fri)",
+    "time": "",
+    "place": "TLA",
+    "artists": "Boundaries, Spite, The Callous Daoboys, Your Spirit Dies",
     "description": ""
   },
   {
@@ -798,6 +917,13 @@
     "description": ""
   },
   {
+    "date": "Apr 02 (Fri)",
+    "time": "",
+    "place": "The Fillmore",
+    "artists": "Clutch, Corrosion OF Conformity, Agnostic Front, Chuck Ragan",
+    "description": ""
+  },
+  {
     "date": "Apr 03 (Fri)",
     "time": "07:30PM",
     "place": "Ruba Club",
@@ -886,6 +1012,13 @@
     "time": "",
     "place": "Cousin Danny's",
     "artists": "Tardive Dyskinesia, Subjects, Demonstrate, Condumb, Acid Test",
+    "description": ""
+  },
+  {
+    "date": "Apr 06 (Tue)",
+    "time": "",
+    "place": "Underground Arts",
+    "artists": "Elder, Blackwater Holylight",
     "description": ""
   },
   {
@@ -987,6 +1120,13 @@
     "description": ""
   },
   {
+    "date": "Apr 10 (Sat)",
+    "time": "",
+    "place": "The Fillmore",
+    "artists": "Decibel Magazine Metal, Beer Fest",
+    "description": ""
+  },
+  {
     "date": "Apr 11 (Sat)",
     "time": "7pm",
     "place": "God's Automatic Body & Spa",
@@ -1036,6 +1176,13 @@
     "description": ""
   },
   {
+    "date": "Apr 12 (Mon)",
+    "time": "",
+    "place": "Nikki Lopez",
+    "artists": "Sister Wife Sex Strike, Local News Legends",
+    "description": ""
+  },
+  {
     "date": "Apr 14 (Tue)",
     "time": "7:30pm",
     "place": "Hailton Mansion",
@@ -1082,6 +1229,13 @@
     "time": "7:30pm",
     "place": "Little Big Planet",
     "artists": "Howling Storm",
+    "description": ""
+  },
+  {
+    "date": "Apr 16 (Fri)",
+    "time": "",
+    "place": "Franklin Music Hall",
+    "artists": "Alexisonfire, Poison the Well, Touché Amoré",
     "description": ""
   },
   {
@@ -1488,6 +1642,13 @@
     "time": "7pm-11pm",
     "place": "Cousin Danny's",
     "artists": "BURSTING (CHICAGO) POSITRONIX/QUIET MAN/SUBTLE BODY",
+    "description": ""
+  },
+  {
+    "date": "May 20 (Thu)",
+    "time": "",
+    "place": "Franklin Music Hall",
+    "artists": "Hum, Pelican, The Life and Times",
     "description": ""
   },
   {
@@ -4228,6 +4389,13 @@
     "description": ""
   },
   {
+    "date": "Nov 01 (Sun)",
+    "time": "",
+    "place": "The Fillmore",
+    "artists": "Underoath, August Burns Red, Atreyu, Emery",
+    "description": ""
+  },
+  {
     "date": "Nov 02 (Mon)",
     "time": "8pm",
     "place": "The Rotunda",
@@ -4760,10 +4928,59 @@
     "description": ""
   },
   {
+    "date": "Nov 28 (Sat)",
+    "time": "",
+    "place": "The Fillmore",
+    "artists": "DragonForce, Ensiferum, Rhapsody of Fire",
+    "description": ""
+  },
+  {
     "date": "Nov 29 (Sun)",
     "time": "",
     "place": "MilkBoy",
     "artists": "Blitzkid",
+    "description": ""
+  },
+  {
+    "date": "Nov 30 (Mon)",
+    "time": "7:30pm",
+    "place": "The Living Signal",
+    "artists": "Eli Wallace , Kyle Motl , Nick Neuburg",
+    "description": ""
+  },
+  {
+    "date": "Nov 30 (Mon)",
+    "time": "7:30pm",
+    "place": "Black Squirrel Club",
+    "artists": "Elijah Thomas Quartet | Paul Giess (solo set)",
+    "description": ""
+  },
+  {
+    "date": "Dec 01 (Tue)",
+    "time": "5pm",
+    "place": "Lerner Center",
+    "artists": "Author Talk: The Museum of Imaginary Musical Instruments",
+    "description": ""
+  },
+  {
+    "date": "Dec 01 (Tue)",
+    "time": "6:30pm",
+    "place": "AMLA Studios at Esperanza",
+    "artists": "Intro to Synths: Wired for Sound",
+    "description": ""
+  },
+  {
+    "date": "Dec 02 (Wed)",
+    "time": "",
+    "place": "The Met",
+    "artists": "Sabaton, Pop Evil, Wings of Steel",
+    "description": ""
+  },
+  {
+    "date": "Dec 03 (Thu)",
+    "time": "6:30pm",
+    "place": "AMLA Studios at Esperanza",
+    "artists": "From Fania to Buchla: East Coast vs. West Coast Synthesis in Latin Music",
     "description": ""
   },
   {
@@ -4782,6 +4999,20 @@
   },
   {
     "date": "Dec 04 (Fri)",
+    "time": "6pm",
+    "place": "Barnes Foundation",
+    "artists": "First Friday : Guitar Trio - Sky Hopinka / Raven Chacon / Andrew Yong Hoon Lee",
+    "description": ""
+  },
+  {
+    "date": "Dec 04 (Fri)",
+    "time": "7pm",
+    "place": "Historic Meeting House",
+    "artists": "Sound Studio - Danielle Nia , sea/saw , Mal4m , Artie Sadtler",
+    "description": ""
+  },
+  {
+    "date": "Dec 04 (Fri)",
     "time": "7:30pm",
     "place": "Calvary Community Center",
     "artists": "MANAS, Totally Automatic & The Early",
@@ -4792,6 +5023,13 @@
     "time": "8pm",
     "place": "The Rotunda",
     "artists": "Water Can Assume Any Form",
+    "description": ""
+  },
+  {
+    "date": "Dec 04 (Fri)",
+    "time": "8pm",
+    "place": "Evangelical Lutheran Church of the Atonement",
+    "artists": "Situation Aesthetics #6 - Ghost in Salad , Quentin Tolimieri",
     "description": ""
   },
   {
@@ -4816,10 +5054,59 @@
     "description": ""
   },
   {
+    "date": "Dec 04 (Fri)",
+    "time": "",
+    "place": "The Fillmore",
+    "artists": "Silverstein, Story of the Year, Stand Atlantic, Footballhead",
+    "description": ""
+  },
+  {
+    "date": "Dec 04 (Fri)",
+    "time": "",
+    "place": "Nikki Lopez",
+    "artists": "Mainliners",
+    "description": ""
+  },
+  {
+    "date": "Dec 05 (Sat)",
+    "time": "7:30pm",
+    "place": "The Grape",
+    "artists": "Secret Family ~ Song People ~ DJ Thrashlyn",
+    "description": ""
+  },
+  {
+    "date": "Dec 05 (Sat)",
+    "time": "8pm",
+    "place": "Fireball Printing",
+    "artists": "whimwham 02",
+    "description": ""
+  },
+  {
     "date": "Dec 05 (Sat)",
     "time": "",
     "place": "Cousin Danny's",
     "artists": "Worm Altar, Blood Spore, Death Possession, Dragging",
+    "description": ""
+  },
+  {
+    "date": "Dec 05 (Sat)",
+    "time": "",
+    "place": "JT's Burgers and Brews",
+    "artists": "Gripper, The Emily Robb Band, Candybar, Civil Rats",
+    "description": ""
+  },
+  {
+    "date": "Dec 06 (Sun)",
+    "time": "",
+    "place": "Underground Arts",
+    "artists": "Koffin Kats, Voodoo Glow Skulls",
+    "description": ""
+  },
+  {
+    "date": "Dec 08 (Tue)",
+    "time": "6:30pm",
+    "place": "AMLA Studios at Esperanza",
+    "artists": "Exploring Filtering",
     "description": ""
   },
   {
@@ -4831,9 +5118,30 @@
   },
   {
     "date": "Dec 10 (Thu)",
+    "time": "6:30pm",
+    "place": "AMLA Studios at Esperanza",
+    "artists": "Intro to Synth Building: Make Your Own Light Theremin",
+    "description": ""
+  },
+  {
+    "date": "Dec 10 (Thu)",
+    "time": "7pm",
+    "place": "The Living Signal",
+    "artists": "Flandrew Fleisenberg, Ann Adachi Group, Masri/Hotep/Pond",
+    "description": ""
+  },
+  {
+    "date": "Dec 10 (Thu)",
     "time": "8pm",
     "place": "The Perch (Large Room)",
     "artists": "Dave Burrell & Steve Swell duo",
+    "description": ""
+  },
+  {
+    "date": "Dec 10 (Thu)",
+    "time": "",
+    "place": "Nikki Lopez",
+    "artists": "Eyehategod",
     "description": ""
   },
   {
@@ -4858,10 +5166,31 @@
     "description": ""
   },
   {
+    "date": "Dec 11 (Fri)",
+    "time": "",
+    "place": "Nikki Lopez",
+    "artists": "Eyehategod",
+    "description": ""
+  },
+  {
     "date": "Dec 12 (Sat)",
     "time": "6pm-11pm",
     "place": "Upper Darby ALH",
     "artists": "ULCER, LIFELESS DARK, FLOWER, NO FUCKER, K.O.S., EARLY GRAVE",
+    "description": ""
+  },
+  {
+    "date": "Dec 12 (Sat)",
+    "time": "7pm-11pm",
+    "place": "JTs Burgers & Brews",
+    "artists": "Street Vengeance/Total Whine/Blank Chrome",
+    "description": ""
+  },
+  {
+    "date": "Dec 12 (Sat)",
+    "time": "7pm",
+    "place": "Pageant: Soloveev",
+    "artists": "Embarker / Dave Public / VOSP / Fricker",
     "description": ""
   },
   {
@@ -4873,9 +5202,23 @@
   },
   {
     "date": "Dec 12 (Sat)",
+    "time": "8pm",
+    "place": "University Lutheran Church",
+    "artists": "GLASS BODY. PHANTOM HORSE.",
+    "description": ""
+  },
+  {
+    "date": "Dec 12 (Sat)",
     "time": "",
     "place": "Ukie Club",
     "artists": "Distant, Heavy, Hitter, Torn Open, Katywentmissing",
+    "description": ""
+  },
+  {
+    "date": "Dec 12 (Sat)",
+    "time": "",
+    "place": "Nikki Lopez",
+    "artists": "Hub City Stompers",
     "description": ""
   },
   {
@@ -4883,6 +5226,41 @@
     "time": "8pm",
     "place": "The Perch (Large Room)",
     "artists": "Magic Tuber Stringband & Sam Wenc",
+    "description": ""
+  },
+  {
+    "date": "Dec 13 (Sun)",
+    "time": "",
+    "place": "Union Transfer",
+    "artists": "The Bouncing Souls, The Suicide Machines, The Flatliners, The Jack Knives",
+    "description": ""
+  },
+  {
+    "date": "Dec 14 (Mon)",
+    "time": "",
+    "place": "Cousin Danny's",
+    "artists": "Pig Pen, The Damage, Corrosives, New Society",
+    "description": ""
+  },
+  {
+    "date": "Dec 15 (Tue)",
+    "time": "6:30pm",
+    "place": "AMLA Studios at Esperanza",
+    "artists": "Exploring Accent, Cycle and Repetition",
+    "description": ""
+  },
+  {
+    "date": "Dec 15 (Tue)",
+    "time": "",
+    "place": "Nikki Lopez",
+    "artists": "Unless, Sunstroke, Hisself",
+    "description": ""
+  },
+  {
+    "date": "Dec 16 (Wed)",
+    "time": "",
+    "place": "TLA",
+    "artists": "Senses Fail, Koyo, Initiate",
     "description": ""
   },
   {
@@ -4897,6 +5275,41 @@
     "time": "8pm",
     "place": "The Rotunda",
     "artists": "Habibi Gün",
+    "description": ""
+  },
+  {
+    "date": "Dec 17 (Thu)",
+    "time": "8pm",
+    "place": "Solar Myth",
+    "artists": "Marta Sánchez",
+    "description": ""
+  },
+  {
+    "date": "Dec 18 (Fri)",
+    "time": "8pm",
+    "place": "Ortlieb's",
+    "artists": "Nazir Ebo residency at Ortlieb's-night 1",
+    "description": ""
+  },
+  {
+    "date": "Dec 19 (Sat)",
+    "time": "7pm",
+    "place": "Pageant: Soloveev",
+    "artists": "Relay For Death / Grout / Love Organ / Apologist",
+    "description": ""
+  },
+  {
+    "date": "Dec 20 (Sun)",
+    "time": "",
+    "place": "TLA",
+    "artists": "Senses Fail",
+    "description": ""
+  },
+  {
+    "date": "Dec 31 (Thu)",
+    "time": "7pm-11pm",
+    "place": "God's Automatic Body & Spa",
+    "artists": "Soji, Songs For Moms, Noun",
     "description": ""
   }
 ]
