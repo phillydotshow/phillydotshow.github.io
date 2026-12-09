@@ -28,6 +28,13 @@
     "description": ""
   },
   {
+    "date": "Jan 15 (Fri)",
+    "time": "7:30pm",
+    "place": "Upper Darby ALH",
+    "artists": "POISON RUIN, RIGOROUS INSTITUTION, CICADA, BEQUEST",
+    "description": ""
+  },
+  {
     "date": "Jan 18 (Sun)",
     "time": "5pm-10pm",
     "place": "God's Automatic Body & Spa",
@@ -56,10 +63,31 @@
     "description": ""
   },
   {
+    "date": "Jan 23 (Sat)",
+    "time": "1pm",
+    "place": "Museum of Music Technology",
+    "artists": "Magic Wands and Morphing Mallets: A Day with Mark Goldstein Featuring the Lightning Wands & Marimba Lumina - IN PERSON",
+    "description": ""
+  },
+  {
+    "date": "Jan 23 (Sat)",
+    "time": "4pm",
+    "place": "A Man Full Of Trouble Tavern",
+    "artists": "Philly Jazz Scene Weekend Fest 2027",
+    "description": ""
+  },
+  {
     "date": "Jan 23 (Fri)",
     "time": "7pm",
     "place": "Johnny Brenda's",
     "artists": "Bone Weapon, Dridge, Spellhammer, Nvnnery",
+    "description": ""
+  },
+  {
+    "date": "Jan 23 (Sat)",
+    "time": "7:30pm",
+    "place": "The Perch (Large Room)",
+    "artists": "Magus (Greg & Jessica Weeks) Mairead Band & Snow Caps",
     "description": ""
   },
   {
@@ -74,6 +102,13 @@
     "time": "",
     "place": "Underground Arts",
     "artists": "Dead Pioneers",
+    "description": ""
+  },
+  {
+    "date": "Jan 24 (Sun)",
+    "time": "4pm",
+    "place": "A Man Full Of Trouble Tavern",
+    "artists": "Philly Jazz Scene Weekend Fest 2027",
     "description": ""
   },
   {
@@ -329,6 +364,20 @@
     "description": ""
   },
   {
+    "date": "Feb 19 (Fri)",
+    "time": "7pm",
+    "place": "The Perch",
+    "artists": "Birdbath Sessions Ep. 2: Anthropocene",
+    "description": ""
+  },
+  {
+    "date": "Feb 20 (Sat)",
+    "time": "7pm",
+    "place": "Museum of Music Technology",
+    "artists": "Lost Atlantis: An Evening With Barry Schrader - IN PERSON",
+    "description": ""
+  },
+  {
     "date": "Feb 20 (Sat)",
     "time": "",
     "place": "PhilaMOCA",
@@ -364,6 +413,13 @@
     "description": ""
   },
   {
+    "date": "Feb 27 (Sat)",
+    "time": "7:30pm",
+    "place": "The Perch (Large Room)",
+    "artists": "Mourning [A] BLKstar & Dave McDonnell's Ansible",
+    "description": ""
+  },
+  {
     "date": "Feb 27 (Fri)",
     "time": "",
     "place": "Cousin Danny's",
@@ -382,6 +438,13 @@
     "time": "7pm",
     "place": "God's Automatic Body & Spa",
     "artists": "Yearn Decay, Jewel Eye, Nick Saia, Wet Eggs, Benoit Francois",
+    "description": ""
+  },
+  {
+    "date": "Feb 28 (Sun)",
+    "time": "7pm",
+    "place": "Maas Building",
+    "artists": "Liminal States series - Zosha Warpeha",
     "description": ""
   },
   {
@@ -620,6 +683,13 @@
     "time": "8:00PM",
     "place": "Solar Myth",
     "artists": "GEORGE",
+    "description": ""
+  },
+  {
+    "date": "Mar 20 (Sat)",
+    "time": "1pm",
+    "place": "Museum of Music Technology",
+    "artists": "Bits, Bytes, and Buchla: Exploring Buchla’s Computer Based Instruments",
     "description": ""
   },
   {
@@ -921,6 +991,20 @@
     "time": "",
     "place": "The Fillmore",
     "artists": "Clutch, Corrosion OF Conformity, Agnostic Front, Chuck Ragan",
+    "description": ""
+  },
+  {
+    "date": "Apr 03 (Sat)",
+    "time": "2pm",
+    "place": "Museum of Music Technology",
+    "artists": "Modern Buchla Reissues with Mike Hunter and Steve McQuarry",
+    "description": ""
+  },
+  {
+    "date": "Apr 03 (Sat)",
+    "time": "7pm",
+    "place": "Philadelphia Ethical Society",
+    "artists": "Mosaic",
     "description": ""
   },
   {
@@ -1236,6 +1320,13 @@
     "time": "",
     "place": "Franklin Music Hall",
     "artists": "Alexisonfire, Poison the Well, Touché Amoré",
+    "description": ""
+  },
+  {
+    "date": "Apr 17 (Sat)",
+    "time": "1pm",
+    "place": "Museum of Music Technology",
+    "artists": "A Buchla Birthday Tribute Featuring Ezra Buchla, Joel Davel, and Ami Radunskaya",
     "description": ""
   },
   {
@@ -5209,6 +5300,13 @@
   },
   {
     "date": "Dec 12 (Sat)",
+    "time": "8pm",
+    "place": "Evangelical Lutheran Church of the Atonement",
+    "artists": "Situation Aesthetics #7 :   Sam Xiao Cody & Will McGoran / Matthew Ryals & Drew Wesely / Minimal Fence",
+    "description": ""
+  },
+  {
+    "date": "Dec 12 (Sat)",
     "time": "",
     "place": "Ukie Club",
     "artists": "Distant, Heavy, Hitter, Torn Open, Katywentmissing",
@@ -5296,6 +5394,20 @@
     "time": "7pm",
     "place": "Pageant: Soloveev",
     "artists": "Relay For Death / Grout / Love Organ / Apologist",
+    "description": ""
+  },
+  {
+    "date": "Dec 19 (Sat)",
+    "time": "7pm",
+    "place": "Saint Michael’s Lutheran Church",
+    "artists": "Passages : Victor Vieira-Branco | patagial veil",
+    "description": ""
+  },
+  {
+    "date": "Dec 19 (Sat)",
+    "time": "8pm",
+    "place": "Ortlieb's",
+    "artists": "Nazir Ebo residency at Ortlieb's- Night 2",
     "description": ""
   },
   {
