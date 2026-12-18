@@ -35,6 +35,13 @@
     "description": ""
   },
   {
+    "date": "Jan 15 (Fri)",
+    "time": "8pm",
+    "place": "The Dumpster Out Back",
+    "artists": "Ponomarev / Golden / Hollenberg + FFMMAP",
+    "description": ""
+  },
+  {
     "date": "Jan 18 (Sun)",
     "time": "5pm-10pm",
     "place": "God's Automatic Body & Spa",
@@ -77,6 +84,13 @@
     "description": ""
   },
   {
+    "date": "Jan 23 (Sat)",
+    "time": "6pm-9:30pm",
+    "place": "Nikki Lopez",
+    "artists": "Anastasia, Salik, Power Doom Smoke Cult",
+    "description": ""
+  },
+  {
     "date": "Jan 23 (Fri)",
     "time": "7pm",
     "place": "Johnny Brenda's",
@@ -88,13 +102,6 @@
     "time": "7:30pm",
     "place": "The Perch (Large Room)",
     "artists": "Magus (Greg & Jessica Weeks) Mairead Band & Snow Caps",
-    "description": ""
-  },
-  {
-    "date": "Jan 23 (Fri)",
-    "time": "",
-    "place": "Nikki Lopez",
-    "artists": "Murder Junkies, Rubbish, Sloppy Bitches, Bad To Worse",
     "description": ""
   },
   {
@@ -263,6 +270,13 @@
     "time": "",
     "place": "Underground Arts",
     "artists": "The Tony Danza Tapdance Extravaganza, Cave In, Primitive Man",
+    "description": ""
+  },
+  {
+    "date": "Feb 06 (Sat)",
+    "time": "8pm",
+    "place": "The Perch",
+    "artists": "Daniel Levin & Laurent Estoppey duo + Ann Adachi-Tasch & Koof Ibi duo",
     "description": ""
   },
   {
@@ -5384,6 +5398,13 @@
   },
   {
     "date": "Dec 18 (Fri)",
+    "time": "7pm-12am",
+    "place": "The Pouch",
+    "artists": "Blisters sappers subtle body ttlc ouchie!",
+    "description": ""
+  },
+  {
+    "date": "Dec 18 (Fri)",
     "time": "8pm",
     "place": "Ortlieb's",
     "artists": "Nazir Ebo residency at Ortlieb's-night 1",
@@ -5405,6 +5426,13 @@
   },
   {
     "date": "Dec 19 (Sat)",
+    "time": "7pm",
+    "place": "the Fidget Space",
+    "artists": "Year - End Showcase - Music * Dance * Poetry",
+    "description": ""
+  },
+  {
+    "date": "Dec 19 (Sat)",
     "time": "8pm",
     "place": "Ortlieb's",
     "artists": "Nazir Ebo residency at Ortlieb's- Night 2",
@@ -5412,9 +5440,37 @@
   },
   {
     "date": "Dec 20 (Sun)",
+    "time": "3pm",
+    "place": "Black Squirrel Club",
+    "artists": "Bobby Zankel's Wonderful Sound Cosmic Rhythm 8 - Winter Solstice Celebration feat. William Parker",
+    "description": ""
+  },
+  {
+    "date": "Dec 20 (Sun)",
+    "time": "5pm",
+    "place": "A Man Full Of Trouble Tavern",
+    "artists": "Victor North and Doug Drewes",
+    "description": ""
+  },
+  {
+    "date": "Dec 20 (Sun)",
     "time": "",
     "place": "TLA",
     "artists": "Senses Fail",
+    "description": ""
+  },
+  {
+    "date": "Dec 22 (Tue)",
+    "time": "7:30pm",
+    "place": "The Living Signal",
+    "artists": "Open Improvisation Lab: Will Fredendall, ????? & Nate Rappaport",
+    "description": ""
+  },
+  {
+    "date": "Dec 29 (Tue)",
+    "time": "7pm",
+    "place": "The Living Signal",
+    "artists": "Open Improvisation Lab: Vocal Explosion",
     "description": ""
   },
   {
