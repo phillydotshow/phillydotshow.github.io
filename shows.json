@@ -7,6 +7,20 @@
     "description": ""
   },
   {
+    "date": "Jan 02 (Sat)",
+    "time": "",
+    "place": "Kung Fu Necktie",
+    "artists": "Weeping Angel, Make it Count, Altered State",
+    "description": ""
+  },
+  {
+    "date": "Jan 03 (Sun)",
+    "time": "7:30pm",
+    "place": "PA",
+    "artists": "Paperdisk, Glazier x Dennis x Fredendall, Mazel, and Weidenhof",
+    "description": ""
+  },
+  {
     "date": "Jan 03 (Sun)",
     "time": "",
     "place": "Nikki Lopez",
@@ -14,10 +28,52 @@
     "description": ""
   },
   {
+    "date": "Jan 06 (Wed)",
+    "time": "7:30pm",
+    "place": "Ukranian League of Philadelphia",
+    "artists": "Jazz Night at the Ukrainian League : Bagriel Meyer's Psychic Truth Unit / BeUs",
+    "description": ""
+  },
+  {
     "date": "Jan 07 (Thu)",
     "time": "7pm-11pm",
     "place": "The First Unitarian Church",
     "artists": "Madman, Demonstrate, Down To The Wire, Ballistix, On The Ground",
+    "description": ""
+  },
+  {
+    "date": "Jan 08 (Fri)",
+    "time": "",
+    "place": "MilkBoy",
+    "artists": "The HIRS Collective, Fed Ash, Otay:onii, Trunk",
+    "description": ""
+  },
+  {
+    "date": "Jan 10 (Sun)",
+    "time": "",
+    "place": "Cousin Danny’s Lounge",
+    "artists": "Extinction A.D., Skullovich, Messiahnide, Mangled Limb",
+    "description": ""
+  },
+  {
+    "date": "Jan 14 (Thu)",
+    "time": "6pm",
+    "place": "Philadelphia Ethical Society",
+    "artists": "Ambient Open Mic",
+    "description": ""
+  },
+  {
+    "date": "Jan 14 (Thu)",
+    "time": "7:30pm",
+    "place": "Abyssinia",
+    "artists": "Pocket Dimensions : Librarian / Two Hearts / Ensemble Unknown",
+    "description": ""
+  },
+  {
+    "date": "Jan 14 (Thu)",
+    "time": "8pm",
+    "place": "Solar Myth",
+    "artists": "Hannah Marks Feed the Fire",
     "description": ""
   },
   {
@@ -39,6 +95,13 @@
     "time": "8pm",
     "place": "The Dumpster Out Back",
     "artists": "Ponomarev / Golden / Hollenberg + FFMMAP",
+    "description": ""
+  },
+  {
+    "date": "Jan 16 (Sat)",
+    "time": "8pm",
+    "place": "Solar Myth",
+    "artists": "Linda Sikhakhane",
     "description": ""
   },
   {
@@ -158,6 +221,13 @@
     "time": "",
     "place": "Underground Arts",
     "artists": "Wolves in the Throne Room, Stygian Bough, Spirit Possession",
+    "description": ""
+  },
+  {
+    "date": "Jan 29 (Fri)",
+    "time": "8pm",
+    "place": "Solar Myth",
+    "artists": "Tim Berne’s Big Satan",
     "description": ""
   },
   {
@@ -315,10 +385,24 @@
     "description": ""
   },
   {
+    "date": "Feb 11 (Thu)",
+    "time": "7pm",
+    "place": "Fringe Arts",
+    "artists": "Henry “Box” Brown: Tales of a Magical Knee-Grow Angel Bat Dawid",
+    "description": ""
+  },
+  {
     "date": "Feb 11 (Wed)",
     "time": "",
     "place": "Johnny Brenda's",
     "artists": "The Black Heart Procession",
+    "description": ""
+  },
+  {
+    "date": "Feb 12 (Fri)",
+    "time": "7pm",
+    "place": "Fringe Arts",
+    "artists": "Henry “Box” Brown: Tales of a Magical Knee-Grow Angel Bat Dawid",
     "description": ""
   },
   {
@@ -340,6 +424,20 @@
     "time": "7pm-930pm",
     "place": "Molly's Books & Records",
     "artists": "Icky Bits, Marshall James Kavanaugh, Holden Linton, Shane Riley",
+    "description": ""
+  },
+  {
+    "date": "Feb 13 (Sat)",
+    "time": "8pm",
+    "place": "The Rotunda",
+    "artists": "Fata Morgana (Paul Giess,/Samir Langus/Nizar Dahmani/Matt Jernigan) The Mirage of Ceuta record release celebration",
+    "description": ""
+  },
+  {
+    "date": "Feb 13 (Sat)",
+    "time": "",
+    "place": "Ukie Club",
+    "artists": "Dying Fetus, Cryptopsy, Gorgasm",
     "description": ""
   },
   {
@@ -378,6 +476,27 @@
     "description": ""
   },
   {
+    "date": "Feb 17 (Wed)",
+    "time": "",
+    "place": "MilkBoy",
+    "artists": "Knoll",
+    "description": ""
+  },
+  {
+    "date": "Feb 18 (Thu)",
+    "time": "8pm",
+    "place": "The Perch (Large Room)",
+    "artists": "Li-Chin Li & Del Rossi Trio",
+    "description": ""
+  },
+  {
+    "date": "Feb 18 (Thu)",
+    "time": "",
+    "place": "Underground Arts",
+    "artists": "Onslaught, Profanatica, Void",
+    "description": ""
+  },
+  {
     "date": "Feb 19 (Fri)",
     "time": "7pm",
     "place": "The Perch",
@@ -389,6 +508,13 @@
     "time": "7pm",
     "place": "Museum of Music Technology",
     "artists": "Lost Atlantis: An Evening With Barry Schrader - IN PERSON",
+    "description": ""
+  },
+  {
+    "date": "Feb 20 (Sat)",
+    "time": "8pm",
+    "place": "Solar Myth",
+    "artists": "Allison Miller’s Boom Tic Boom",
     "description": ""
   },
   {
@@ -407,9 +533,23 @@
   },
   {
     "date": "Feb 21 (Sun)",
+    "time": "8pm",
+    "place": "Solar Myth",
+    "artists": "Immanuel Wilkins & PRISM Quartet",
+    "description": ""
+  },
+  {
+    "date": "Feb 21 (Sun)",
     "time": "",
     "place": "Johnny Brenda's",
     "artists": "Nervosa, Castrator, Embryonic Autopsy",
+    "description": ""
+  },
+  {
+    "date": "Feb 22 (Mon)",
+    "time": "7pm",
+    "place": "Solar Myth",
+    "artists": "aja monet",
     "description": ""
   },
   {
@@ -424,6 +564,13 @@
     "time": "",
     "place": "Brooklyn Bowl",
     "artists": "Northlane, Allt, Aviana, Reliqa",
+    "description": ""
+  },
+  {
+    "date": "Feb 26 (Fri)",
+    "time": "",
+    "place": "First Unitarian Church",
+    "artists": "Comeback Kid, Big Ass Truck I.E., Foreign Hands, Hold My Own",
     "description": ""
   },
   {
@@ -476,6 +623,13 @@
     "description": ""
   },
   {
+    "date": "Mar 01 (Mon)",
+    "time": "",
+    "place": "Brooklyn Bowl",
+    "artists": "Power Trip, Nails, 200 Stab Wounds, Crossspitter",
+    "description": ""
+  },
+  {
     "date": "Mar 02 (Tue)",
     "time": "",
     "place": "The Met",
@@ -501,6 +655,20 @@
     "time": "",
     "place": "BOK",
     "artists": "Henbane scores Susan Kleckner films",
+    "description": ""
+  },
+  {
+    "date": "Mar 06 (Sat)",
+    "time": "",
+    "place": "First Unitarian Church",
+    "artists": "Bulldozer",
+    "description": ""
+  },
+  {
+    "date": "Mar 07 (Sun)",
+    "time": "7pm",
+    "place": "University Lutheran Church",
+    "artists": "Listening, awakening, changing Sarah Cunningham and Haocong Gu, viola da gamba",
     "description": ""
   },
   {
@@ -589,9 +757,23 @@
   },
   {
     "date": "Mar 12 (Fri)",
+    "time": "8pm",
+    "place": "Solar Myth",
+    "artists": "John Zorn’s Flatlands",
+    "description": ""
+  },
+  {
+    "date": "Mar 12 (Fri)",
     "time": "",
     "place": "Brooklyn Bowl",
     "artists": "Thrown, Guilt Trip, Fromjoy",
+    "description": ""
+  },
+  {
+    "date": "Mar 12 (Fri)",
+    "time": "",
+    "place": "Ukie Club",
+    "artists": "Outta Pocket, Fatal Realm, Sin Against Sin",
     "description": ""
   },
   {
@@ -599,6 +781,20 @@
     "time": "7:30PM",
     "place": "Annenberg Center",
     "artists": "Alarm Will Sound with Bora Yoon",
+    "description": ""
+  },
+  {
+    "date": "Mar 13 (Sat)",
+    "time": "8pm",
+    "place": "The Perch",
+    "artists": "Skúli Sverrisson & John McCowen duo",
+    "description": ""
+  },
+  {
+    "date": "Mar 14 (Sun)",
+    "time": "3pm",
+    "place": "Marion Anderson Hall",
+    "artists": "Curtis Symphony Orchestra: Osmo Leads Shostakovich 4",
     "description": ""
   },
   {
@@ -697,6 +893,13 @@
     "time": "8:00PM",
     "place": "Solar Myth",
     "artists": "GEORGE",
+    "description": ""
+  },
+  {
+    "date": "Mar 19 (Fri)",
+    "time": "",
+    "place": "The Fillmore",
+    "artists": "Dayseeker, Fit For a King, Rain City Drive, Colorblind",
     "description": ""
   },
   {
@@ -1477,6 +1680,13 @@
     "description": ""
   },
   {
+    "date": "Apr 26 (Mon)",
+    "time": "",
+    "place": "Underground Arts",
+    "artists": "Unto Others, Pallbearer, Wayfarer",
+    "description": ""
+  },
+  {
     "date": "Apr 27 (Mon)",
     "time": "7:30pm",
     "place": "Above Solar Myth",
@@ -1488,6 +1698,13 @@
     "time": "8pm",
     "place": "The Perch",
     "artists": "Audrey Chen / Flandrew Fleisenberg , Schuyler Thum",
+    "description": ""
+  },
+  {
+    "date": "Apr 30 (Fri)",
+    "time": "",
+    "place": "Union Transfer",
+    "artists": "Of Mice & Men, Kingdom of Giants, Bødywash",
     "description": ""
   },
   {
@@ -1554,6 +1771,13 @@
     "description": ""
   },
   {
+    "date": "May 03 (Mon)",
+    "time": "",
+    "place": "The Fillmore",
+    "artists": "Gatta Morta",
+    "description": ""
+  },
+  {
     "date": "May 04 (Mon)",
     "time": "8pm",
     "place": "Head Long Dance Theater",
@@ -1607,6 +1831,13 @@
     "time": "3pm",
     "place": "Power Market",
     "artists": "Odean Pope, Craig McIver, Diane Monroe, Victor North, Harold Smith, and Nimrod Speaks.",
+    "description": ""
+  },
+  {
+    "date": "May 10 (Mon)",
+    "time": "",
+    "place": "The Fillmore",
+    "artists": "President, Holding Absence, Sace6, Ando San",
     "description": ""
   },
   {
@@ -1754,6 +1985,13 @@
     "time": "",
     "place": "Franklin Music Hall",
     "artists": "Hum, Pelican, The Life and Times",
+    "description": ""
+  },
+  {
+    "date": "May 20 (Thu)",
+    "time": "",
+    "place": "Underground Arts",
+    "artists": "Slomosa",
     "description": ""
   },
   {
@@ -2209,6 +2447,13 @@
     "time": "8pm",
     "place": "Johnny Brenda's",
     "artists": "Basic / Bark Culture / The ER Band",
+    "description": ""
+  },
+  {
+    "date": "Jun 17 (Thu)",
+    "time": "",
+    "place": "Underground Arts",
+    "artists": "Windhand, Early Moods",
     "description": ""
   },
   {
@@ -5467,10 +5712,24 @@
     "description": ""
   },
   {
+    "date": "Dec 24 (Thu)",
+    "time": "7pm-12:55am",
+    "place": "Abyssinia",
+    "artists": "Inoculated City, ME (Mercedes Esparza), Todd Killingz Platinum",
+    "description": ""
+  },
+  {
     "date": "Dec 29 (Tue)",
     "time": "7pm",
     "place": "The Living Signal",
     "artists": "Open Improvisation Lab: Vocal Explosion",
+    "description": ""
+  },
+  {
+    "date": "Dec 31 (Thu)",
+    "time": "6pm",
+    "place": "Cousin Danny's",
+    "artists": "MUTATED MESS - 3 Days of Punk, Peace & Parties",
     "description": ""
   },
   {
